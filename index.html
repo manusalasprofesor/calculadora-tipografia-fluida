@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de tipografía fluida</title>
+    <!-- Mis estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="calculator">
+        <h1>Calculadora de clamp() para tipografía fluida</h1>
+
+        <div class="grid">
+            <label>Viewport mínimo (px)
+            <input type="number" id="vmin" value="320">
+            </label>
+
+            <label>Viewport máximo (px)
+            <input type="number" id="vmax" value="1200">
+            </label>
+
+            <label>Fuente mínima (px)
+            <input type="number" id="fmin" value="16">
+            </label>
+
+            <label>Fuente máxima (px)
+            <input type="number" id="fmax" value="24">
+            </label>
+        </div>
+
+        <button id="calculate">Calcular clamp()</button>
+
+        <div class="results">
+            <p><strong>Pendiente:</strong> <span id="slope">—</span></p>
+            <p><strong>Valor fluido (vw):</strong> <span id="vw">—</span></p>
+            <p><strong>Base (px):</strong> <span id="base">—</span></p>
+
+            <h2>Resultado final</h2>
+            <code id="clampResult">clamp()</code>
+        </div>
+    </div>
+    <!-- Mis scripts -->
+    <script src="js/scripts.js"></script>
+</body>
+</html>
